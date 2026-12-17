@@ -2,11 +2,11 @@
 4:"/test-sylwetki/_next/static/chunks/3kd0gwfm-w7nu.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-b:"/test-sylwetki/_next/static/chunks/335t3px4nq1yc.js"
-c:"/test-sylwetki/_next/static/chunks/2kwi1p1v4zd-m.js"
+b:"/test-sylwetki/_next/static/chunks/1pljl_b-iouk4.js"
+c:"/test-sylwetki/_next/static/chunks/34x1yn_g5n4cv.js"
 d:"/test-sylwetki/_next/static/chunks/3hq0ok7qcjyq2.js"
-e:"/test-sylwetki/_next/static/chunks/078rdswii5t74.js"
-f:"/test-sylwetki/_next/static/chunks/0ggeso3he41wz.js"
+e:"/test-sylwetki/_next/static/chunks/001zv-v2ns289.js"
+f:"/test-sylwetki/_next/static/chunks/2yiyl9gmoluil.js"
 10:I[26352,["$b","$c","$d","$e","$f"],"PricingPage"]
 11:I[97367,["$4"],"OutletBoundary"]
 12:"$Sreact.suspense"
@@ -18,10 +18,10 @@ f:"/test-sylwetki/_next/static/chunks/0ggeso3he41wz.js"
 8:X
 8:C
 9:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L10",null,{}],[["$","script","script-0",{"src":"/test-sylwetki/_next/static/chunks/078rdswii5t74.js","async":true}],["$","script","script-1",{"src":"/test-sylwetki/_next/static/chunks/0ggeso3he41wz.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L10",null,{}],[["$","script","script-0",{"src":"/test-sylwetki/_next/static/chunks/001zv-v2ns289.js","async":true}],["$","script","script-1",{"src":"/test-sylwetki/_next/static/chunks/2yiyl9gmoluil.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
 2:[["children",{"s":"cennik","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"pl","s":[]},"h":131120,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0E0F11"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cennik · Fitness Platform"}],["$","meta","1",{"name":"description","content":"Planowany model subskrypcji dla trenerów, podopiecznych i osób trenujących samodzielnie. Ceny są w przygotowaniu i zostaną ogłoszone przed premierą."}],["$","meta","2",{"name":"application-name","content":"Fitness Platform"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"Cennik · Fitness Platform"}],["$","meta","5",{"property":"og:description","content":"Planowany model subskrypcji dla trenerów, podopiecznych i osób trenujących samodzielnie. Ceny są w przygotowaniu i zostaną ogłoszone przed premierą."}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Cennik · Fitness Platform"}],["$","meta","8",{"name":"twitter:description","content":"Planowany model subskrypcji dla trenerów, podopiecznych i osób trenujących samodzielnie. Ceny są w przygotowaniu i zostaną ogłoszone przed premierą."}],["$","link","9",{"rel":"icon","href":"/test-sylwetki/icon.svg?icon.36xgr-rhxa_gu.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","10",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"yihAmMEIndTMSTDKZLURW"}
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#07111A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cennik · Fitness Platform"}],["$","meta","1",{"name":"description","content":"Planowany model subskrypcji dla trenerów, podopiecznych i osób trenujących samodzielnie. Ceny są w przygotowaniu i zostaną ogłoszone przed premierą."}],["$","meta","2",{"name":"application-name","content":"Fitness Platform"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"Cennik · Fitness Platform"}],["$","meta","5",{"property":"og:description","content":"Planowany model subskrypcji dla trenerów, podopiecznych i osób trenujących samodzielnie. Ceny są w przygotowaniu i zostaną ogłoszone przed premierą."}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Cennik · Fitness Platform"}],["$","meta","8",{"name":"twitter:description","content":"Planowany model subskrypcji dla trenerów, podopiecznych i osób trenujących samodzielnie. Ceny są w przygotowaniu i zostaną ogłoszone przed premierą."}],["$","link","9",{"rel":"icon","href":"/test-sylwetki/icon.svg?icon.36xgr-rhxa_gu.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","10",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"lLT6MAl32rq7gYGvGic8X"}
 13:null
 1b:true
 9:300
