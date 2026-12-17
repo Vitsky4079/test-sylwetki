@@ -1,11 +1,9 @@
-# Anatomy Lab
+# Fitness Platform · strona produktu
 
-Interaktywna demonstracja 20 wariantów sylwetki. Możesz zmienić proporcje, wybrać widok z przodu lub z tyłu i podświetlić poszczególne mięśnie. Profile demonstracyjne korzystają z przykładowych danych.
+Publiczna strona produktu (nazwa robocza, aplikacja w fazie rozwoju): strona główna i cennik, po polsku i angielsku. Ekrany to prototyp na danych demonstracyjnych, ceny nie są ostateczne.
 
-## GitHub Pages
+Adres: [vitsky4079.github.io/test-sylwetki/](https://vitsky4079.github.io/test-sylwetki/) (Settings → Pages: gałąź **main**, folder **/ (root)**).
 
-W sekcji **Settings → Pages** wybierz **Deploy from a branch**, gałąź **main** i folder **/ (root)**. Zapisz ustawienia.
+To gotowy eksport statyczny. Źródło: `apps/marketing` w repozytorium FitnessPlatform (gałąź `opus/web-01-marketing-site`), budowane poleceniem `node scripts/export-pages.mjs /test-sylwetki`. Biblioteki i font opisano w [LICENSES.txt](LICENSES.txt).
 
-Adres po uruchomieniu publikacji to [vitsky4079.github.io/test-sylwetki/](https://vitsky4079.github.io/test-sylwetki/).
-
-Repozytorium zawiera gotową stronę statyczną. Do działania wystarczy przeglądarka z obsługą JavaScript. Użyte biblioteki i font Inter opisano w [LICENSES.txt](LICENSES.txt).
+Poprzednia wersja (Anatomy Lab, 20 wariantów sylwetki) jest w historii tego repozytorium.
